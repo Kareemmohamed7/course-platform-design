@@ -1,0 +1,28 @@
+
+body{background:#F7F6F3;margin:0}
+.rv-bar{position:sticky;top:0;z-index:99999;background:#0B0F17;display:flex;align-items:center;
+  gap:8px;padding:8px 12px;font-family:'IBM Plex Sans Arabic',sans-serif}
+.rv-bar .t{color:#fff;font-size:12.5px;font-weight:600;white-space:nowrap}
+.rv-tabs{display:flex;gap:5px;flex-wrap:wrap;margin-inline-start:auto}
+.rv-tabs a{color:rgba(255,255,255,.62);font-size:11.5px;padding:5px 8px;border-radius:8px;
+  white-space:nowrap;text-decoration:none}
+.rv-tabs a.on{background:#5B3DF5;color:#fff;font-weight:600}
+.rv-menu{display:none;position:relative;margin-inline-start:auto}
+.rv-menu summary{list-style:none;cursor:pointer;height:40px;padding:0 12px;border-radius:10px;
+  background:rgba(255,255,255,.14);color:#fff;display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600}
+.rv-menu .mi{font-size:17px;line-height:1}
+@media (min-width:787px){.rv-menu .mt{display:none}}
+.rv-menu summary::-webkit-details-marker{display:none}
+.rv-panel{position:absolute;top:48px;inset-inline-end:0;background:#fff;border-radius:14px;
+  box-shadow:0 24px 50px -20px rgba(0,0,0,.5);padding:8px;min-width:238px;display:flex;flex-direction:column;z-index:9}
+.rv-panel a{padding:11px 13px;border-radius:9px;font-size:14px;color:#0B0F17;text-decoration:none}
+.rv-panel a.on{background:#EFEBFF;color:#3A22C9;font-weight:600}
+@media (max-width:786px){.rv-tabs{display:none}.rv-menu{display:block}.rv-bar .t{font-size:12px}}
+.rv-bar{flex-wrap:wrap}
+.rv-sub{width:100%;margin-inline-start:0;border-top:1px solid rgba(255,255,255,.12);padding-top:6px}
+.rv-sub .lbl{color:rgba(255,255,255,.45);font-size:11.5px;padding:5px 4px;white-space:nowrap}
+.desk{width:100%;max-width:1440px;margin:0 auto;background:#F7F6F3}
+.desk .nav{position:relative;z-index:9000}
+.phonewrap{max-width:390px;margin:0 auto;background:#fff;min-height:60vh}
+@media (min-width:560px){.phonewrap{margin:30px auto;border:10px solid #10131B;border-radius:44px;overflow:hidden;min-height:0}}
+.phonewrap .nav,.phonewrap .m-tabs{position:relative;z-index:9000}
