@@ -1,12 +1,22 @@
-# شيفت (Shift) — تصميم منصة كورسات عربية
+# Shift · شيفت — course platform design build
 
-نسخة من الملفات المنشورة على: https://course-design-masr.surge.sh
+Design build for an Arabic course platform: 16 screens covering the home page, course catalogue, course page, lesson player, checkout, student dashboard, plans and FAQ.
 
-آخر مزامنة: 8 ديسمبر 2026 — الملفات هنا مطابقة للموقع الشغّال بالحرف، من غير أي تعديل.
-التصميم كان اسمه «أكاديميتي»، واتغيّر على الموقع لـ «شيفت | Shift».
+![Shift · شيفت — course platform design build preview](docs/preview.png)
 
-الصفحات: رئيسية، كورسات، صفحة كورس، درس، خطط، دفع، لوحة تحكم، ومسارات.
+**Live:** https://course-platform-design.vercel.app
 
-## ملاحظات
-- الموقع نسخة ثابتة (HTML/CSS/JS). أي تعديل في الملفات دي مش بيتنشر على الموقع لوحده.
-- للتشغيل محليًا: افتح `index.html` في المتصفح، أو شغّل سيرفر محلي في نفس الفولدر.
+## What it does
+
+- 16 linked screens with a design index page
+- Catalogue, course and lesson pages
+- Checkout, plans and student dashboard
+- Arabic RTL, no build step
+
+## Stack
+
+`HTML` · `CSS` · `JavaScript`
+
+## Notes
+
+Design build only: the pages are static and not connected to a backend.
